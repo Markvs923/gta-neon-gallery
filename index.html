@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>GTA VI • Neon Gallery</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ff00ff">
+<link rel="manifest" href="manifest.json">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="canvas"></div>
+<div id="ui">
+  <div id="header">
+    <h1>GTA VI NEON GALLERY</h1>
+    <p>3D Parallax Mind Map • Drag to pan • Move mouse to tilt • Click to expand</p>
+  </div>
+  <div id="controls">
+    <button class="btn" onclick="resetView()">RESET VIEW</button>
+    <button class="btn" onclick="focusTrailers()">TRAILERS</button>
+    <button class="btn" onclick="focusScreenshots()">SCREENSHOTS</button>
+    <button class="btn" onclick="focusLocations()">LOCATIONS</button>
+  </div>
+  <div id="hint">DRAG / SWIPE TO PAN ANY DIRECTION<br>MOUSE MOVE FOR TILT / PARALLAX<br>CLICK ANY CARD TO EXPAND</div>
+</div>
+<div id="modal">
+  <div id="modal-content">
+    <span id="close" onclick="closeModal()">&times;</span>
+    <div id="modal-media"></div>
+    <h2 id="modal-title"></h2>
+    <p id="modal-desc"></p>
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
